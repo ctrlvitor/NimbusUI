@@ -1,4 +1,4 @@
-# NimbusUI Weather App
+# 𝙉𝙞𝙢𝙗𝙪𝙨𝙐𝙄 𝙒𝙚𝙖𝙩𝙝𝙚𝙧 𝘼𝙥𝙥
 
 Sleek weather interface powered by OpenWeatherMap. Real-time conditions, animated icons, and mobile-first design. Built for clarity, speed, and chill atmospheric vibes.
 
