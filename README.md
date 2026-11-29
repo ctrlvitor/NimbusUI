@@ -31,4 +31,4 @@ Deployed on Vercel or any static hosting with zero-config for quick and reliable
 
 ---
 
-Created by Vitor S.
+thanks for taking a look.
